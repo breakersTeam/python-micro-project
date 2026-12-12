@@ -1,0 +1,12 @@
+===== PYTHON LEARNING TRACKER REPORT =====
+
+--- Member 1 ---
+Name: Bailasan
+Age: 22
+Field: AI
+Python confidence: 97
+Topics:
+- Variables
+- Loops
+- Function
+Evaluation: Great progress!
