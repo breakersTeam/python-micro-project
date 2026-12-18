@@ -1,0 +1,21 @@
+BREAKERS AI - PYTHON LEARNING TRACKER
+Generated on: 2026-12-18 09:42
+========================================
+
+Member 1
+Name: lamar | Age: 19
+Field: ai | Python confidence: 80
+Topics: variables, loops, ai
+Feedback: Great progress
+----------------------------------------
+Member 2
+Name: asmaa | Age: 22
+Field: data | Python confidence: 50
+Topics: functions, lists, dictionaries
+Feedback: Good start, keep practicing
+----------------------------------------
+
+TEAM SUMMARY
+Total members: 2
+Average confidence: 65.0/100
+Most common topic: Variables (1 member(s))
