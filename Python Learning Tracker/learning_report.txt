@@ -1,0 +1,12 @@
+Name: marwa
+Age: 19
+Learning field: python
+Python confidence: 90
+Evaluation: Excellent
+
+Name: lara
+Age: 19
+Learning field: python
+Python confidence: 80
+Evaluation: Excellent
+
