@@ -1,0 +1,14 @@
+PYTHON LEARNING TRACKER REPORT
+
+Member 1
+Name: Karam | Age: 21
+Field: AI | Python confidence: 85
+Topics: Variables, Loops, Functions
+Great progress
+
+Member 2
+Name: Sara | Age: 20
+Field: Data | Python confidence: 45
+Topics: Lists, Dicts, Files
+Keep learning, you will improve
+
